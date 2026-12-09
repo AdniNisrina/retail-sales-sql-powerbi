@@ -27,7 +27,9 @@
 
 \*\*Decision it supports:\*\* Decide which categories to promote and stock more of, also which to review or drop.
 
+\*\*Findings:\*\* The top 10 categories bring in about 62% of all revenue (R$8.42M of R$13.49M). health_beauty leads with R$1.26M, followed by watches_gifts (R$1.20M) and bed_bath_table (R$1.04M). bed_bath_table sells the most items (11,097) but earns less per item than watches_gifts. The lowest-revenue categories overall (for example security_and_services with 2 items) are tiny niches, so I also looked at categories with at least 100 items sold. Among those, the lowest earners are christmas_supplies (R$8.8k), fashion_underwear_beach (R$9.5k) and fashion_male_clothing (R$10.7k). Price per item explains part of this: food_drink and christmas_supplies average roughly R$55 to R$58 per item, while costruction_tools_tools averages about R$154. **610 products have no category** and **2 categories have no English translation**, so I kept them using a **LEFT JOIN**.
 
+\*\*SQL:\*\* [sql/04_q2_categories.sql](sql/04_q2_categories.sql)
 
 **### 3. Repeat customers**
 
@@ -80,6 +82,7 @@
 - Orders with status canceled or unavailable are excluded.
 - Trend analysis uses Jan 2017 to Aug 2018. Earlier and later months are incomplete.
 - Nov 2016 has no orders in the data.
+- Lowest-earning category comparisons use only categories with at least 100 items sold to avoid tiny niches. While, products with no category or no English translation are kept, shown by their Portuguese name or as "unknown".
 
 \## Data source
 

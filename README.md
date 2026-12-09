@@ -16,6 +16,9 @@
 
 \*\*Decision it supports:\*\* Know when to run promotions and when to stock up ahead of the busiest months.
 
+\*\*Findings:\*\* Between Jan 2017 and Aug 2018, monthly revenue grew from about R$120k to R$850k-R$990k. The three highest months were 1) Nov 2017 (R$1.00M, 7,421 orders), 2) Apr 2018 (R$993.6k) and 3) May 2018 (R$992.9k). Sep-Dec 2016 and Sep 2018 hold very few orders (1 to 290), so they are treated as incomplete and left out of the trend. **No orders appear in Nov 2016.**
+
+\*\*SQL:\*\* [sql/03_q1_monthly_revenue.sql](sql/03_q1_monthly_revenue.sql)
 
 
 **### 2. Product categories**
@@ -72,7 +75,11 @@
 
 \*\*Decision it supports:\*\* Decide which states to focus marketing and stock on based on revenue and order size.
 
-
+## Definitions and data notes
+- **Revenue** is the sum of item price (shipping excluded), in Brazilian reais (BRL).
+- Orders with status canceled or unavailable are excluded.
+- Trend analysis uses Jan 2017 to Aug 2018. Earlier and later months are incomplete.
+- Nov 2016 has no orders in the data.
 
 \## Data source
 

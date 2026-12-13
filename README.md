@@ -48,7 +48,7 @@
 
 
 
-\*\*SQL:\*\* \[sql/05\_q3\_repeat\_customers.sql](sql/05\_q3\_repeat\_customers.sql)
+\*\*SQL:\*\* \[sql/05\_q3\_repeat\_customers.sql](sql/05_q3_repeat_customers.sql)
 
 
 
